@@ -1,0 +1,419 @@
+/* Global styling */
+
+#root {
+    width: 98%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background-color: rgb(253, 240, 213);
+    color: #4a4949;
+}
+
+main h2 {
+    color: #263b60;
+    font-weight: bold;
+}
+
+main h3 {
+    color: #344d75;
+}
+
+/* Header styling */
+
+header {
+    background-color: #263b60;
+    color: rgb(255, 225, 255);
+    padding: 25px;
+    text-align: center;
+}
+
+.title-card {
+    font-weight: bold;
+}
+
+nav {
+    background-color: #344d75;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+}
+
+nav button {
+    background: none;
+    border: none;
+    color: white;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 13px;
+}
+
+nav button:hover {
+    background-color: #678ac6;
+    border-radius: 5px;
+}
+
+main {
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+
+}
+
+/* Task management */
+
+.input-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.input-row input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #668aff;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+.input-row button,
+.task-card button {
+    background-color: #344d75;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.task-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.task-card span {
+    flex: 1;
+}
+
+.task-card button {
+    background-color: #b94040;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Calendar */
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.calendar-header button {
+    background-color: #344d75;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 5px;
+}
+
+.weekday {
+    text-align: center;
+    font-weight: bold;
+    padding: 15px 0;
+}
+
+.calendar-day,
+.empty-day {
+    min-height: 90px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.calendar-day {
+    background-color: white;
+    border: 1px solid #ddd;
+    text-align: left;
+    cursor: pointer;
+    font-family: inherit;
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
+
+.calendar-day:hover {
+    background-color: #e4ebf5;
+}
+
+.selected-day {
+    background-color: #d4e2f7;
+    border: 2px solid #344d75;
+}
+
+.calendar-event {
+    display: block;
+    background-color: #344d75;
+    color: white;
+    padding: 5px;
+    margin-top: 5px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.event-editor {
+    background-color: white;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.event-editor .task-card {
+    margin-bottom: 10px;
+}
+
+/* Group management */
+
+.group-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.group-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.group-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.group-header div {
+    flex: 1;
+}
+
+.group-header h3 {
+    margin: 0;
+}
+
+.group-header p {
+    color: gray;
+    margin-bottom: 0;
+}
+
+.group-header button {
+    background-color: #344d75;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.group-header .delete-button {
+    background-color: #b94040;
+}
+
+.group-members {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.group-members .task-card {
+    margin-bottom: 10px;
+}
+
+/* Dashboard */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.dashboard-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-top: 4px solid #344d75;
+}
+
+.dashboard-card h3 {
+    margin-top: 0;
+}
+
+.dashboard-count {
+    font-size: 42px;
+    font-weight: bold;
+    color: #344d75;
+    margin: 20px 0;
+}
+
+.dashboard-item {
+    padding: 12px 0;
+    border-top: 1px solid #ddd;
+    overflow-wrap: anywhere;
+}
+
+.dashboard-item p {
+    color: gray;
+    font-size: 13px;
+    margin: 5px 0 0;
+}
+
+@media (max-width: 768px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+
+    main {
+        padding: 15px;
+    }
+
+    header {
+        padding: 20px 15px;
+    }
+
+    nav {
+        gap: 5px;
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+
+    nav button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .input-row {
+        flex-direction: column;
+    }
+
+    .calendar-day,
+    .empty-day {
+        min-height: 60px;
+        padding: 4px;
+    }
+
+    .calendar-event {
+        font-size: 10px;
+        padding: 3px;
+    }
+
+    .weekday {
+        font-size: 12px;
+    }
+
+    .group-header,
+    .task-card {
+        flex-wrap: wrap;
+    }
+
+    .event-editor,
+    .group-card {
+        padding: 15px;
+    }
+}
+
+
+/* Group workspace */
+
+.back-button {
+    background: none;
+    border: none;
+    color: #344d75;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    padding: 10px 0;
+}
+
+.back-button:hover {
+    text-decoration: underline;
+}
+
+.workspace-header {
+    background-color: white;
+    border-left: 5px solid #344d75;
+    border-radius: 8px;
+    padding: 25px;
+    margin: 15px 0 20px;
+}
+
+.workspace-header h2 {
+    margin: 0;
+}
+
+.workspace-header p {
+    color: gray;
+    margin-bottom: 0;
+}
+
+.group-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #ccc;
+}
+
+.group-nav button {
+    background-color: #344d75;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.group-nav button:hover {
+    background-color: #263b60;
+}
