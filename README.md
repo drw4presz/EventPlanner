@@ -1,16 +1,60 @@
-# React + Vite
+# Event Planner
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Application Name:** Event Planner
 
-Currently, two official plugins are available:
+**Application Description:** A responsive web application designed to centralize personal and group organization through interactive calendars, task management, and independent group workspaces. done using React architecture, HTML, CSS, Node.js, JavaScript and Vite
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Live Application:** https://drw4presz.github.io/EventPlanner/
 
-## React Compiler
+## Major Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Create, complete, and delete personal tasks.
+2. Create and manage events through an interactive calendar.
+3. Create and manage groups and their member lists.
+4. Access independent group dashboards, calendars, and task lists.
+5. View upcoming events and pending tasks through a centralized dashboard.
+6. Preserve application data between browser sessions using local storage.
 
-## Expanding the ESLint configuration
+## Pages and Screens
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Dashboard:** Overview of pending tasks, upcoming events, and existing groups.
+- **Calendar:** Interactive monthly calendar with event creation and deletion.
+- **Tasks:** Personal task management with completion tracking.
+- **Groups:** Group creation, member management, and access to individual group workspaces.
+- **Group Dashboard:** A dedicated workspace containing a group's own calendar, tasks, and members.
+
+## Technologies Used
+
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Node.js and npm
+- Browser Local Storage
+- GitHub Pages
+
+## Application Architecture
+
+The application uses a component-based React architecture. Individual components handle navigation, dashboards, calendars, tasks, and group management. React state enables dynamic updates to the interface without requiring page reloads.
+
+Reusable components allow personal and group workspaces to share functionality while maintaining independent data.
+
+## Running Locally
+
+Clone the repository and execute the following commands:
+
+```bash
+npm install
+npm run dev
+```
+
+Open in a web browser.
+
+## Deployment
+
+The application is deployed through GitHub Pages. A production build can be generated and published using:
+
+```bash
+npm run deploy
+```
